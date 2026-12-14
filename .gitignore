@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+dead_stock_data.json
+dead_stock_data.json.bak
+*.tmp
+linkedin-banner.png

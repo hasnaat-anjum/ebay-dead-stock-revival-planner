@@ -1,0 +1,13 @@
+rank,day,date,weekday,sku,title,channel,bucket,age_days,health,diagnosis,action,current_price,suggested_price,floor_price,discount_percent,quantity,capital_tied,cash_freed_if_sold,done
+1,1,2026-12-14,Monday,DS-012,Electric Scooter Helmet with LED Rear Light,eBay,Dead,150,63,overstock_slow,Markdown to $101.99,119.99,101.99,78.96,15.0,18,1116.00,1835.82,
+2,1,2026-12-14,Monday,DS-014,Designer Sunglasses Polarized UV400 with Case,eBay,Clearance,240,45,watchers_no_sales,Send offer to watchers at $112.49,149.99,112.49,89.11,25.0,7,490.00,787.43,
+3,1,2026-12-14,Monday,DS-009,Pro Non-Slip Yoga Mat 6mm Extra Thick,eBay,Stale,80,66,overstock_slow,Markdown to $40.49,44.99,40.49,21.90,10.0,45,765.00,1822.05,
+4,1,2026-12-14,Monday,DS-010,Handmade Full-Grain Leather Wallet Bifold,eBay,Dead,120,29,low_views,Relist / refresh (no markdown — at/below profit floor),36.99,36.99,38.39,0.0,10,300.00,369.90,
+5,1,2026-12-14,Monday,DS-013,Board Game Expansion Pack Sealed English Edition,eBay,Clearance,210,6,low_views,Relist with new title/photos + markdown to $37.49,49.99,37.49,25.71,25.01,9,180.00,337.41,
+6,2,2026-12-15,Tuesday,DS-006,Resistance Bands Set of 5 with Carry Bag,eBay,Watch,40,63,slow_but_selling,Markdown to $28.49,29.99,28.49,14.29,5.0,60,660.00,1709.40,
+7,2,2026-12-15,Tuesday,DS-011,Refurbished Noise-Cancelling Headphones Over-Ear,eBay,Dead,135,53,slow_but_selling,Markdown to $51.07,54.99,51.07,51.07,7.13,6,240.00,306.42,
+8,2,2026-12-15,Tuesday,DS-005,Hot-Swap Mechanical Keyboard RGB Brown Switches,eBay,Watch,52,59,views_no_watchers,Reprice to $85.49 + fix trust signals,89.99,85.49,61.21,5.0,8,384.00,683.92,
+9,2,2026-12-15,Tuesday,DS-008,Retro USB Game Controller for PC and Emulators,eBay,Stale,68,66,watchers_no_sales,Send offer to watchers at $67.49,74.99,67.49,44.73,10.0,5,175.00,337.45,
+10,2,2026-12-15,Tuesday,DS-007,Set of 4 Ceramic Plant Pots with Drainage,eBay,Stale,75,22,low_views,Relist with new title/photos + markdown to $31.49,34.99,31.49,18.10,10.0,12,168.00,377.88,
+11,3,2026-12-16,Wednesday,DS-002,MagSafe Compatible Clear Phone Case iPhone 15,eBay,Fresh,20,63,monitor,Monitor 7 days; improve title/photos,19.99,19.99,7.95,0.0,50,300.00,999.50,
+12,3,2026-12-16,Wednesday,DS-004,Vintage Denim Jacket Size M Washed Blue,eBay,Watch,45,69,watchers_no_sales,Send offer to watchers at $56.99,59.99,56.99,28.24,5.0,3,66.00,170.97,
